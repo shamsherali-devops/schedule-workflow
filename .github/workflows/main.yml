@@ -9,5 +9,5 @@ jobs:
 
     steps:
       - name: print message
-        run: "schedule work flow message"
+        run: echo "schedule work flow message"
     
